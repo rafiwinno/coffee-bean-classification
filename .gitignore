@@ -1,0 +1,53 @@
+# ===== Personal working notes (kept local, not published) =====
+docs/
+
+# ===== Dataset & data (large files; dataset is licensed by its authors) =====
+data/
+datasets/
+*.zip
+*.tar
+*.tar.gz
+
+# ===== Trained models & checkpoints (host on Hugging Face Hub / GitHub Releases) =====
+models/
+checkpoints/
+runs/
+*.h5
+*.keras
+*.pt
+*.pth
+*.onnx
+*.tflite
+*.ckpt
+
+# ===== Secrets / API keys =====
+.env
+.env.*
+!.env.example
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# ===== Logs & experiment outputs =====
+logs/
+wandb/
+mlruns/
+outputs/
+
+# ===== Frontend (for the web demo later) =====
+node_modules/
+dist/
+build/
+
+# ===== Editor & OS =====
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
