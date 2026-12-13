@@ -25,7 +25,7 @@ Project ini menggunakan dataset **USK-Coffee** dari Universitas Syiah Kuala:
 - Per kelas: 1.200 train / 400 validasi / 400 test
 - Lisensi: **CC BY-NC-SA 4.0** (non-komersial, wajib mencantumkan sumber)
 
-Dataset **tidak disertakan** di repositori ini. Unduh dari [Roboflow Universe](https://universe.roboflow.com/norak/usk-coffe-qiph1) dalam format klasifikasi (*Folder Structure*), lalu letakkan di folder `data/`.
+Dataset **tidak disertakan** di repositori ini. Salinan di [Roboflow Universe](https://universe.roboflow.com/norak/usk-coffe-qiph1) dipakai dengan cara: *Fork Dataset* → *Generate New Version* (tanpa preprocessing, tanpa augmentasi, pembagian split asli 4.800 / 1.600 / 1.600) → ekspor format **YOLOv8**. Pada salinan ini kelas *premium* bernama **"baik"**; notebook menyeragamkannya secara otomatis.
 
 **Sitasi:**
 > A. Febriana, K. Muchtar, R. Dawood, and C.-Y. Lin, "USK-COFFEE Dataset: A Multi-class Green Arabica Coffee Bean Dataset for Deep Learning," *2022 IEEE International Conference on Cybernetics and Computational Intelligence (CyberneticsCom)*, 2022, pp. 469–473. doi: [10.1109/CyberneticsCom55287.2022.9865489](https://doi.org/10.1109/CyberneticsCom55287.2022.9865489)
@@ -57,7 +57,7 @@ coffee-bean-classification/
 
 Notebook dapat dijalankan di **Kaggle** atau **Google Colab** (GPU gratis), maupun secara lokal.
 
-1. Unduh USK-Coffee dari Roboflow dalam format *Folder Structure*.
+1. Dapatkan USK-Coffee dari Roboflow dalam format **YOLOv8** (lihat bagian Dataset).
 2. Pilih tempat menjalankan:
    - **Kaggle:** unggah ZIP sebagai Kaggle Dataset (private), lalu tambahkan ke notebook. Folder dataset akan terdeteksi otomatis.
    - **Colab:** simpan ZIP di Google Drive dan isi `COLAB_ZIP_PATH` di sel konfigurasi notebook.
@@ -68,12 +68,6 @@ Notebook dapat dijalankan di **Kaggle** atau **Google Colab** (GPU gratis), maup
 3. Buka `notebooks/01-eda.ipynb` dan jalankan semua sel.
 
 > Sejak versi 2.11, TensorFlow tidak mendukung GPU di Windows native. Gunakan Kaggle, Colab, atau WSL2 untuk training dengan GPU.
-
-## Roadmap
-
-- [ ] **V1:** EDA, baseline, perbandingan arsitektur, error analysis, Grad-CAM, demo Gradio
-- [ ] **V2:** Evaluasi pada foto dunia nyata (*domain shift*), demo FastAPI + React
-- [ ] **V3:** Deteksi banyak biji dalam satu gambar (YOLO) dan estimasi persentase biji cacat
 
 ## Teknologi
 

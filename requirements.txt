@@ -12,6 +12,7 @@ tensorflow>=2.15
 
 # EDA
 imagehash
+pyyaml
 
 # Notebook & konfigurasi
 jupyter
