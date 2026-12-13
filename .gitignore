@@ -1,14 +1,14 @@
-# ===== Personal working notes (kept local, not published) =====
+# ===== Catatan kerja pribadi (hanya di lokal, tidak dipublikasikan) =====
 docs/
 
-# ===== Dataset & data (large files; dataset is licensed by its authors) =====
+# ===== Dataset & data (ukuran besar; dataset berlisensi milik pembuatnya) =====
 data/
 datasets/
 *.zip
 *.tar
 *.tar.gz
 
-# ===== Trained models & checkpoints (host on Hugging Face Hub / GitHub Releases) =====
+# ===== Model terlatih & checkpoint (simpan di Hugging Face Hub / GitHub Releases) =====
 models/
 checkpoints/
 runs/
@@ -20,7 +20,7 @@ runs/
 *.tflite
 *.ckpt
 
-# ===== Secrets / API keys =====
+# ===== Rahasia / API key =====
 .env
 .env.*
 !.env.example
@@ -34,13 +34,13 @@ venv/
 env/
 .ipynb_checkpoints/
 
-# ===== Logs & experiment outputs =====
+# ===== Log & output eksperimen =====
 logs/
 wandb/
 mlruns/
 outputs/
 
-# ===== Frontend (for the web demo later) =====
+# ===== Frontend (untuk demo web nanti) =====
 node_modules/
 dist/
 build/

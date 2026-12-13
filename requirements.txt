@@ -1,0 +1,18 @@
+# Inti
+numpy
+pandas
+matplotlib
+pillow
+scipy
+scikit-learn
+
+# Deep learning
+# Catatan: TensorFlow GPU tidak didukung di Windows native sejak versi 2.11 (gunakan Kaggle, Colab, atau WSL2)
+tensorflow>=2.15
+
+# EDA
+imagehash
+
+# Notebook & konfigurasi
+jupyter
+python-dotenv
