@@ -2,7 +2,7 @@
 
 Mengklasifikasikan biji kopi Arabika hijau (belum disangrai) ke dalam empat kelas mutu (**premium, defect, peaberry, longberry**) menggunakan *transfer learning*, dilengkapi demo web untuk mencoba model.
 
-> **Status:** 🚧 Dalam pengerjaan — EDA, baseline, dan perbandingan arsitektur selesai, tahap fine-tuning
+> **Status:** 🚧 Dalam pengerjaan — fine-tuning selesai, tahap evaluasi akhir
 
 ## Latar Belakang
 
@@ -50,7 +50,8 @@ coffee-bean-classification/
 ├── notebooks/
 │   ├── 01-eda.ipynb                      # eksplorasi data
 │   ├── 02-baseline.ipynb                 # baseline MobileNetV3 (feature extraction)
-│   └── 03-perbandingan-arsitektur.ipynb  # MobileNetV3 vs EfficientNet vs ResNet50
+│   ├── 03-perbandingan-arsitektur.ipynb  # MobileNetV3 vs EfficientNet vs ResNet50
+│   └── 04-fine-tuning.ipynb              # fine-tuning EfficientNetB0 dan MobileNetV3
 ├── requirements.txt
 └── README.md
 ```
@@ -67,7 +68,7 @@ Notebook dapat dijalankan di **Kaggle** atau **Google Colab** (GPU gratis), maup
      ```bash
      pip install -r requirements.txt
      ```
-3. Jalankan notebook secara berurutan: `01-eda.ipynb` (cukup CPU), lalu `02-baseline.ipynb` dan `03-perbandingan-arsitektur.ipynb` (gunakan GPU).
+3. Jalankan notebook secara berurutan: `01-eda.ipynb` (cukup CPU), lalu `02-baseline.ipynb`, `03-perbandingan-arsitektur.ipynb`, dan `04-fine-tuning.ipynb` (gunakan GPU).
 
 > Sejak versi 2.11, TensorFlow tidak mendukung GPU di Windows native. Gunakan Kaggle, Colab, atau WSL2 untuk training dengan GPU.
 
